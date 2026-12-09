@@ -13,6 +13,19 @@ const printProjects = [
     imgUrl: '/images/print_design02.png', label: 'Brochure', title: '제품 제안서', desc: <>자사의 QR오더 신규 가맹점 유치 및<br />세일즈를 돕기 위해 제작된 제안서</>
   },
   {
+    id: 8,
+    icon: (
+      <div className="relative w-full self-stretch">
+        <img src="/images/sum_print_design08.png" className="absolute inset-0 h-full w-full object-contain" alt="야외 현수막·간판 디자인" />
+      </div>
+    ),
+    imgUrl: '/images/print_design08.png',
+    label: 'Outdoor Signage',
+    title: '야외 현수막·간판 디자인',
+    desc: <>미스터피자의 할인 혜택을 알리는 현수막과<br />브랜드를 한눈에 알아볼 수 있는 간판</>,
+    popupClassName: 'w-[500px]'
+  },
+  {
     id: 3, icon: <img src="/images/sum_print_design03.png" className="w-full h-full object-cover" alt="축제 홍보 리플릿" />,
     imgUrl: '/images/print_design03.png', label: 'Leaflet', title: '축제 홍보 리플릿', desc: <>축제 주최측 및 부스 운영자를 대상으로<br />무인 결제 키오스크 대여를 제안하는 리플릿</>
   },
